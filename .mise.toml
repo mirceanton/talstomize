@@ -5,7 +5,7 @@
 go = "1.27.5"
 golangci-lint = "2.15.0"
 "github:goreleaser/goreleaser" = "v2.20.5"
-"aqua:siderolabs/talos" = "1.14.7"
+"aqua:siderolabs/talos" = "1.14.8"
 sops = "3.13.3"
 
 # =================================================================================================
